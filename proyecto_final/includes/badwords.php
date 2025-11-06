@@ -1,0 +1,25 @@
+<?php
+return [
+    'tonto', 'idiota', 'imbecil', 'estupido', 'burro', 'menso', 'tarado','anal',
+    'pendejo', 'pendeja', 'cabron', 'cabrona', 'maldito', 'maldita',
+    'baboso', 'babosa', 'loco', 'loca', 'payaso', 'payasa',
+    'huevon', 'huevona', 'huevos', 'cojudo', 'cojuda', 'culero', 'culera',
+    'mierda', 'caca', 'asco', 'zorra', 'puta', 'puto', 'putita', 'putilla',
+    'perra', 'perro', 'marica', 'maricon', 'maricón', 'mamón', 'mamona',
+    'chinga', 'chingar', 'chingada', 'chingado', 'chingadera',
+    'coño', 'picha', 'pito', 'verga', 'vergazo', 'verguita', 'cabrón',
+    'gey','gay','sexo','pene','cuca','kuka','panochon','tildo','bicho',
+    'culito', 'culazo', 'culo', 'nalgas', 'chingón', 'chingona','cerote', 
+    'cerota', 'mula', 'mulas', 'pizado', 'pizada', 'pizudo', 'pizuda',
+    'puchica', 'púchica', 'shuca', 'shuco', 'shuca', 'pija', 'pijudo', 'pijuda',
+    'pijazo', 'pijuda', 'chingadera', 'chingón', 'chingona', 'chingadera',
+    'babosada', 'babosadas', 'culero', 'culera', 'cachudo', 'cachuda',
+    'mamahuevo', 'mamahuevos', 'hijueputa', 'hijo de puta', 'hija de puta',
+    'malparido', 'malparida', 'desgraciado', 'desgraciada', 'cochino', 'cochina',
+    'asqueroso', 'asquerosa', 'pajero', 'pajera', 'paja', 'mierdero',
+    'culiolo', 'culiola', 'cuche', 'pendejada', 'pendejadas',
+    'qk','mprdhdpt','hpt', 'hp', 'pta', 'ptm', 'ptmr', 'vrga', 'v3rga', 'mierd', 'idiot',
+    'tnto', 'imbec', 'maric', 'put', 'cul', 'verg', 'cerot', 'pizad', 'pajad',
+    'fuck', 'fucking', 'shit', 'bitch', 'asshole', 'dick', 'bastard',
+    'motherfucker', 'slut', 'whore', 'loser'
+];

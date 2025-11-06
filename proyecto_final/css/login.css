@@ -1,0 +1,196 @@
+:root {
+  --bg: #f3f6f9;
+  --card: #ffffff;
+  --muted: #666;
+  --accent1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --accent-color: #667eea; /* Añadida variable simple para focos */
+  --shadow: 0 6px 18px rgba(44,62,80,0.08);
+  --radius: 14px;
+  --max-width: 1100px;
+}
+
+
+ /*---------Reset y estilos base----------*/
+
+*{
+  box-sizing: border-box;
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(1000px 400px at 10% 10%, rgba(118,75,162,0.06), transparent),
+              radial-gradient(800px 300px at 90% 90%, rgba(102,126,234,0.04), transparent),
+              var(--bg);
+  color: #222;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+
+.centered {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/*--------Card / contenedor de login---------*/
+.card {
+  background: var(--card);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 26px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.card:hover {
+  transition: 0.5s;
+  transform: scale(1.02); 
+}
+
+/*------Marca / título-------*/
+.auth-card .brand {
+  text-align: center;
+  margin: 0;
+  font-size: 28px;
+  background: -webkit-linear-gradient(45deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: 0.4px;
+  /* Separación visual */
+  padding: 10px 0; 
+}
+
+/*---------- Alertas--------*/
+.alert {
+  width: 90%;             /* Ancho relativo, no ocupa toda la pantalla */
+  max-width: 400px;       /* Limita el tamaño máximo */
+  margin: 12px auto;      /* Centrado horizontal y margen vertical */
+  text-align: center;
+  background: #ffefef;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+  padding: 10px 14px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* Sombra ligera */
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/*--------Formularios y inputs---------*/
+
+.login-buttons form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px; 
+}
+
+input, textarea, select {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #e6e9ef;
+  background: #fbfdff;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+
+input:focus, textarea:focus, select:focus {
+  outline: none; 
+  border-color: var(--accent-color); 
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+/*---------Botones---------*/
+.btn {
+  position: relative;
+  text-align: center;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: #fff;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  text-decoration: none; 
+  font-weight: 600;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+
+.btn.guest-inline {
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-bottom: 16px; 
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.06);
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: 0.3s ease;
+}
+
+.btn.guest-inline:hover {
+  background: #000811;
+  color: #fff;
+}
+
+
+.btn.ghost {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: transparent;
+  color: #333;
+  border: 1px solid rgba(0,0,0,0.06);
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  width: auto;
+  height: auto;
+  display: flex;
+  z-index: 10;
+}
+
+.btn.ghost:hover {
+  background: #000811;
+  color: #fff;
+}
+
+/*---------Link de registro abajo---------*/
+.form-buttons {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.form-buttons .boot {
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.form-buttons .boot:hover {
+  text-decoration: none;
+}
+
+/*----------Responsive----------*/
+@media (max-width: 800px) {
+  .card {
+    padding: 18px;
+  }
+}
